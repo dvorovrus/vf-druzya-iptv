@@ -408,10 +408,10 @@
   <programme start="20261128005800 +0300" stop="20261128012000 +0300" channel="vf-friends">
     <title>т/с Эпизод в котором рождается ребёнок ┊ 2</title>
   </programme>
-  <programme start="20261128012000 +0300" stop="20261128014400 +0300" channel="vf-friends">
+  <programme start="20261128012000 +0300" stop="20261128014300 +0300" channel="vf-friends">
     <title>т/с Эпизод в котором никто не делает предложения</title>
   </programme>
-  <programme start="20261128014400 +0300" stop="20261128020700 +0300" channel="vf-friends">
+  <programme start="20261128014300 +0300" stop="20261128020700 +0300" channel="vf-friends">
     <title>т/с Эпизод, где плачет Эмма</title>
   </programme>
   <programme start="20261128020700 +0300" stop="20261128023000 +0300" channel="vf-friends">
@@ -420,13 +420,13 @@
   <programme start="20261128023000 +0300" stop="20261128025300 +0300" channel="vf-friends">
     <title>т/с Эпизод с акулами</title>
   </programme>
-  <programme start="20261128025300 +0300" stop="20261128031700 +0300" channel="vf-friends">
+  <programme start="20261128025300 +0300" stop="20261128031600 +0300" channel="vf-friends">
     <title>т/с Эпизод с днём рождения Фиби</title>
   </programme>
-  <programme start="20261128031700 +0300" stop="20261128034900 +0300" channel="vf-friends">
+  <programme start="20261128031600 +0300" stop="20261128034800 +0300" channel="vf-friends">
     <title>т/с Эпизод с няней мужского пола</title>
   </programme>
-  <programme start="20261128034900 +0300" stop="20261128041200 +0300" channel="vf-friends">
+  <programme start="20261128034800 +0300" stop="20261128041200 +0300" channel="vf-friends">
     <title>т/с Эпизод с неуместной песней Росса</title>
   </programme>
   <programme start="20261128041200 +0300" stop="20261128043700 +0300" channel="vf-friends">
@@ -435,10 +435,10 @@
   <programme start="20261128043700 +0300" stop="20261128050000 +0300" channel="vf-friends">
     <title>т/с Эпизод с телефонным номером Рэйчел</title>
   </programme>
-  <programme start="20261128050000 +0300" stop="20261128052400 +0300" channel="vf-friends">
+  <programme start="20261128050000 +0300" stop="20261128052300 +0300" channel="vf-friends">
     <title>т/с Эпизод с Рождеством в Талсе</title>
   </programme>
-  <programme start="20261128052400 +0300" stop="20261128054700 +0300" channel="vf-friends">
+  <programme start="20261128052300 +0300" stop="20261128054700 +0300" channel="vf-friends">
     <title>т/с Эпизод, где Рэйчел возвращается на работу</title>
   </programme>
   <programme start="20261128054700 +0300" stop="20261128061000 +0300" channel="vf-friends">
@@ -453,16 +453,13 @@
   <programme start="20261128070400 +0300" stop="20261128072700 +0300" channel="vf-friends">
     <title>т/с Эпизод с хулиганством</title>
   </programme>
-  <programme start="20261128072700 +0300" stop="20261128075000 +0300" channel="vf-friends">
+  <programme start="20261128072700 +0300" stop="20261128081400 +0300" channel="vf-friends">
     <title>т/с Эпизод с пластикой груди</title>
   </programme>
-  <programme start="20261128075000 +0300" stop="20261128081400 +0300" channel="vf-friends">
-    <title>т/с Эпизод с поминками</title>
-  </programme>
-  <programme start="20261128081400 +0300" stop="20261128083700 +0300" channel="vf-friends">
+  <programme start="20261128081400 +0300" stop="20261128083600 +0300" channel="vf-friends">
     <title>т/с Эпизод с лотереей</title>
   </programme>
-  <programme start="20261128083700 +0300" stop="20261128090100 +0300" channel="vf-friends">
+  <programme start="20261128083600 +0300" stop="20261128090100 +0300" channel="vf-friends">
     <title>т/с Эпизод со сном Рэйчел</title>
   </programme>
   <programme start="20261128090100 +0300" stop="20261128092500 +0300" channel="vf-friends">
@@ -471,13 +468,13 @@
   <programme start="20261128092500 +0300" stop="20261128095200 +0300" channel="vf-friends">
     <title>т/с Эпизод с результатом теста</title>
   </programme>
-  <programme start="20261128095200 +0300" stop="20261128101700 +0300" channel="vf-friends">
+  <programme start="20261128095200 +0300" stop="20261128101600 +0300" channel="vf-friends">
     <title>т/с Эпизод с донором</title>
   </programme>
-  <programme start="20261128101700 +0300" stop="20261128110700 +0300" channel="vf-friends">
+  <programme start="20261128101600 +0300" stop="20261128110600 +0300" channel="vf-friends">
     <title>т/с Эпизод на Барбадосе</title>
   </programme>
-  <programme start="20261128110700 +0300" stop="20261128113600 +0300" channel="vf-friends">
+  <programme start="20261128110600 +0300" stop="20261128113600 +0300" channel="vf-friends">
     <title>т/с Эпизод после поцелуя Джо и Рейчел</title>
   </programme>
   <programme start="20261128113600 +0300" stop="20261128120000 +0300" channel="vf-friends">
@@ -489,10 +486,10 @@
   <programme start="20261128122400 +0300" stop="20261128124700 +0300" channel="vf-friends">
     <title>т/с Эпизод с тортом</title>
   </programme>
-  <programme start="20261128124700 +0300" stop="20261128131600 +0300" channel="vf-friends">
+  <programme start="20261128124700 +0300" stop="20261128131500 +0300" channel="vf-friends">
     <title>т/с Эпизод, в котором сестра Рэйчел нянчится</title>
   </programme>
-  <programme start="20261128131600 +0300" stop="20261128134000 +0300" channel="vf-friends">
+  <programme start="20261128131500 +0300" stop="20261128134000 +0300" channel="vf-friends">
     <title>т/с Эпизод с грантом Росса</title>
   </programme>
   <programme start="20261128134000 +0300" stop="20261128140300 +0300" channel="vf-friends">
@@ -507,16 +504,16 @@
   <programme start="20261128145100 +0300" stop="20261128151400 +0300" channel="vf-friends">
     <title>т/с Эпизод, в котором Чендлер пойман</title>
   </programme>
-  <programme start="20261128151400 +0300" stop="20261128154200 +0300" channel="vf-friends">
+  <programme start="20261128151400 +0300" stop="20261128154100 +0300" channel="vf-friends">
     <title>т/с Эпизод, где стриптизёр плачет</title>
   </programme>
-  <programme start="20261128154200 +0300" stop="20261128161100 +0300" channel="vf-friends">
+  <programme start="20261128154100 +0300" stop="20261128161100 +0300" channel="vf-friends">
     <title>т/с Эпизод со свадьбой Фиби</title>
   </programme>
-  <programme start="20261128161100 +0300" stop="20261128163500 +0300" channel="vf-friends">
+  <programme start="20261128161100 +0300" stop="20261128163400 +0300" channel="vf-friends">
     <title>т/с Эпизод, где Джо разговаривает по-французски</title>
   </programme>
-  <programme start="20261128163500 +0300" stop="20261128165800 +0300" channel="vf-friends">
+  <programme start="20261128163400 +0300" stop="20261128165800 +0300" channel="vf-friends">
     <title>т/с Эпизод с Принцессой Консуэлой</title>
   </programme>
   <programme start="20261128165800 +0300" stop="20261128172100 +0300" channel="vf-friends">
@@ -525,10 +522,10 @@
   <programme start="20261128172100 +0300" stop="20261128174400 +0300" channel="vf-friends">
     <title>т/с Эпизод с прощальной вечеринкой Рэйчел</title>
   </programme>
-  <programme start="20261128174400 +0300" stop="20261128183200 +0300" channel="vf-friends">
+  <programme start="20261128174400 +0300" stop="20261128183100 +0300" channel="vf-friends">
     <title>т/с Финальный эпизод</title>
   </programme>
-  <programme start="20261128183200 +0300" stop="20261128185400 +0300" channel="vf-friends">
+  <programme start="20261128183100 +0300" stop="20261128185400 +0300" channel="vf-friends">
     <title>т/с Эпизод, где Моника берёт новую соседку</title>
   </programme>
   <programme start="20261128185400 +0300" stop="20261128191700 +0300" channel="vf-friends">
@@ -537,107 +534,299 @@
   <programme start="20261128191700 +0300" stop="20261128194000 +0300" channel="vf-friends">
     <title>т/с Эпизод с большим пальцем</title>
   </programme>
-  <programme start="20261128194000 +0300" stop="20261128200300 +0300" channel="vf-friends">
+  <programme start="20261128194000 +0300" stop="20261128200200 +0300" channel="vf-friends">
     <title>т/с Эпизод с Джорджем Стефанопулосом</title>
   </programme>
-  <programme start="20261128200300 +0300" stop="20261128202600 +0300" channel="vf-friends">
+  <programme start="20261128200200 +0300" stop="20261128202500 +0300" channel="vf-friends">
     <title>т/с Эпизод с восточногерманским стиральным порошком</title>
   </programme>
-  <programme start="20261128202600 +0300" stop="20261128204600 +0300" channel="vf-friends">
+  <programme start="20261128202500 +0300" stop="20261128204600 +0300" channel="vf-friends">
     <title>т/с Эпизод с задом</title>
   </programme>
-  <programme start="20261128204600 +0300" stop="20261128210900 +0300" channel="vf-friends">
+  <programme start="20261128204600 +0300" stop="20261128210800 +0300" channel="vf-friends">
     <title>т/с Эпизод, в котором отключается свет</title>
   </programme>
-  <programme start="20261128210900 +0300" stop="20261128213200 +0300" channel="vf-friends">
+  <programme start="20261128210800 +0300" stop="20261128213100 +0300" channel="vf-friends">
     <title>т/с Эпизод, где Нана умирает дважды</title>
   </programme>
-  <programme start="20261128213200 +0300" stop="20261128215500 +0300" channel="vf-friends">
+  <programme start="20261128213100 +0300" stop="20261128215400 +0300" channel="vf-friends">
     <title>т/с Эпизод, где улетает Суперпёс</title>
   </programme>
-  <programme start="20261128215500 +0300" stop="20261128221700 +0300" channel="vf-friends">
+  <programme start="20261128215400 +0300" stop="20261128221700 +0300" channel="vf-friends">
     <title>т/с Эпизод с обезьяной</title>
   </programme>
-  <programme start="20261128221700 +0300" stop="20261128224000 +0300" channel="vf-friends">
+  <programme start="20261128221700 +0300" stop="20261128223900 +0300" channel="vf-friends">
     <title>т/с Эпизод с госпожой Бинг</title>
   </programme>
-  <programme start="20261128224000 +0300" stop="20261128230300 +0300" channel="vf-friends">
+  <programme start="20261128223900 +0300" stop="20261128230200 +0300" channel="vf-friends">
     <title>т/с Эпизод с дюжиной лазаний</title>
   </programme>
-  <programme start="20261128230300 +0300" stop="20261128232600 +0300" channel="vf-friends">
+  <programme start="20261128230200 +0300" stop="20261128232500 +0300" channel="vf-friends">
     <title>т/с Эпизод с грудью</title>
   </programme>
-  <programme start="20261128232600 +0300" stop="20261128234800 +0300" channel="vf-friends">
+  <programme start="20261128232500 +0300" stop="20261128234800 +0300" channel="vf-friends">
     <title>т/с Эпизод с конфетками-сердцами</title>
   </programme>
   <programme start="20261128234800 +0300" stop="20261129001100 +0300" channel="vf-friends">
     <title>т/с Эпизод с обкуренным парнем</title>
   </programme>
-  <programme start="20261129001100 +0300" stop="20261129003400 +0300" channel="vf-friends">
+  <programme start="20261129001100 +0300" stop="20261129003300 +0300" channel="vf-friends">
     <title>т/с Эпизод с двумя частями ┊ 1</title>
   </programme>
-  <programme start="20261129003400 +0300" stop="20261129005700 +0300" channel="vf-friends">
+  <programme start="20261129003300 +0300" stop="20261129005600 +0300" channel="vf-friends">
     <title>т/с Эпизод с двумя частями ┊ 2</title>
   </programme>
-  <programme start="20261129005700 +0300" stop="20261129011900 +0300" channel="vf-friends">
+  <programme start="20261129005600 +0300" stop="20261129011900 +0300" channel="vf-friends">
     <title>т/с Эпизод с покером</title>
   </programme>
   <programme start="20261129011900 +0300" stop="20261129014200 +0300" channel="vf-friends">
     <title>т/с Эпизод, где обезьяна сбегает</title>
   </programme>
-  <programme start="20261129014200 +0300" stop="20261129020500 +0300" channel="vf-friends">
+  <programme start="20261129014200 +0300" stop="20261129020400 +0300" channel="vf-friends">
     <title>т/с Эпизод со злым ортодонтом</title>
   </programme>
-  <programme start="20261129020500 +0300" stop="20261129022800 +0300" channel="vf-friends">
+  <programme start="20261129020400 +0300" stop="20261129022700 +0300" channel="vf-friends">
     <title>т/с Эпизод с фальшивой Моникой</title>
   </programme>
-  <programme start="20261129022800 +0300" stop="20261129025000 +0300" channel="vf-friends">
+  <programme start="20261129022700 +0300" stop="20261129025000 +0300" channel="vf-friends">
     <title>т/с Эпизод с ик-фактором</title>
   </programme>
-  <programme start="20261129025000 +0300" stop="20261129031300 +0300" channel="vf-friends">
+  <programme start="20261129025000 +0300" stop="20261129031200 +0300" channel="vf-friends">
     <title>т/с Эпизод с рождением</title>
   </programme>
-  <programme start="20261129031300 +0300" stop="20261129033600 +0300" channel="vf-friends">
+  <programme start="20261129031200 +0300" stop="20261129033500 +0300" channel="vf-friends">
     <title>т/с Эпизод, где Рейчел понимает</title>
   </programme>
-  <programme start="20261129033600 +0300" stop="20261129035800 +0300" channel="vf-friends">
+  <programme start="20261129033500 +0300" stop="20261129035700 +0300" channel="vf-friends">
     <title>т/с Эпизод с новой подругой Росса</title>
   </programme>
-  <programme start="20261129035800 +0300" stop="20261129042100 +0300" channel="vf-friends">
+  <programme start="20261129035700 +0300" stop="20261129042000 +0300" channel="vf-friends">
     <title>т/с Эпизод с грудным молоком</title>
   </programme>
-  <programme start="20261129042100 +0300" stop="20261129044400 +0300" channel="vf-friends">
+  <programme start="20261129042000 +0300" stop="20261129044300 +0300" channel="vf-friends">
     <title>т/с Эпизод, где мистер Хеклс умирает</title>
   </programme>
-  <programme start="20261129044400 +0300" stop="20261129050600 +0300" channel="vf-friends">
+  <programme start="20261129044300 +0300" stop="20261129050600 +0300" channel="vf-friends">
     <title>т/с Эпизод с мужем Фиби</title>
   </programme>
   <programme start="20261129050600 +0300" stop="20261129052900 +0300" channel="vf-friends">
     <title>т/с Эпизод с пятью бифштексами и баклажаном</title>
   </programme>
-  <programme start="20261129052900 +0300" stop="20261129055200 +0300" channel="vf-friends">
+  <programme start="20261129052900 +0300" stop="20261129055100 +0300" channel="vf-friends">
     <title>т/с Эпизод с младенцем в автобусе</title>
   </programme>
-  <programme start="20261129055200 +0300" stop="20261129061500 +0300" channel="vf-friends">
+  <programme start="20261129055100 +0300" stop="20261129061400 +0300" channel="vf-friends">
     <title>т/с Эпизод, где Росс выясняет</title>
   </programme>
-  <programme start="20261129061500 +0300" stop="20261129063800 +0300" channel="vf-friends">
+  <programme start="20261129061400 +0300" stop="20261129063700 +0300" channel="vf-friends">
     <title>т/с Эпизод со списком</title>
   </programme>
-  <programme start="20261129063800 +0300" stop="20261129070000 +0300" channel="vf-friends">
+  <programme start="20261129063700 +0300" stop="20261129070000 +0300" channel="vf-friends">
     <title>т/с Эпизод с отцом Фиби</title>
   </programme>
   <programme start="20261129070000 +0300" stop="20261129072300 +0300" channel="vf-friends">
     <title>т/с Эпизод с Рассом</title>
   </programme>
-  <programme start="20261129072300 +0300" stop="20261129074600 +0300" channel="vf-friends">
+  <programme start="20261129072300 +0300" stop="20261129074500 +0300" channel="vf-friends">
     <title>т/с Эпизод с лесбийской свадьбой</title>
   </programme>
-  <programme start="20261129074600 +0300" stop="20261129080900 +0300" channel="vf-friends">
+  <programme start="20261129074500 +0300" stop="20261129080800 +0300" channel="vf-friends">
     <title>т/с Эпизод после Суперкубка ┊ 1</title>
   </programme>
-  <programme start="20261129080900 +0300" stop="20261129083100 +0300" channel="vf-friends">
+  <programme start="20261129080800 +0300" stop="20261129083100 +0300" channel="vf-friends">
     <title>т/с Эпизод после Суперкубка ┊ 2</title>
+  </programme>
+  <programme start="20261129083100 +0300" stop="20261129085300 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где смотрят видео с выпускного бала</title>
+  </programme>
+  <programme start="20261129085300 +0300" stop="20261129091600 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где Росс и Рейчел … ну, вы знаете</title>
+  </programme>
+  <programme start="20261129091600 +0300" stop="20261129093900 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где Джо выселяется</title>
+  </programme>
+  <programme start="20261129093900 +0300" stop="20261129100200 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где Эдди заселяется</title>
+  </programme>
+  <programme start="20261129100200 +0300" stop="20261129102400 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где доктор Рэморе умирает</title>
+  </programme>
+  <programme start="20261129102400 +0300" stop="20261129104700 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где Эдди не хочет выселяться</title>
+  </programme>
+  <programme start="20261129104700 +0300" stop="20261129111000 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где старый Йеллер умирает</title>
+  </programme>
+  <programme start="20261129111000 +0300" stop="20261129113300 +0300" channel="vf-friends">
+    <title>т/с Эпизод с хулиганами</title>
+  </programme>
+  <programme start="20261129113300 +0300" stop="20261129115500 +0300" channel="vf-friends">
+    <title>т/с Эпизод с двумя вечеринками</title>
+  </programme>
+  <programme start="20261129115500 +0300" stop="20261129121800 +0300" channel="vf-friends">
+    <title>т/с Эпизод с ветрянкой</title>
+  </programme>
+  <programme start="20261129121800 +0300" stop="20261129124100 +0300" channel="vf-friends">
+    <title>т/с Эпизод со свадьбой Барри и Минди</title>
+  </programme>
+  <programme start="20261129124100 +0300" stop="20261129130300 +0300" channel="vf-friends">
+    <title>т/с Эпизод с фантазией о принцессе Лейе</title>
+  </programme>
+  <programme start="20261129130300 +0300" stop="20261129132600 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где никто не готов</title>
+  </programme>
+  <programme start="20261129132600 +0300" stop="20261129134900 +0300" channel="vf-friends">
+    <title>т/с Эпизод с джемом</title>
+  </programme>
+  <programme start="20261129134900 +0300" stop="20261129141200 +0300" channel="vf-friends">
+    <title>т/с Эпизод с метафорическим туннелем</title>
+  </programme>
+  <programme start="20261129141200 +0300" stop="20261129143500 +0300" channel="vf-friends">
+    <title>т/с Эпизод с Фрэнком-младшим</title>
+  </programme>
+  <programme start="20261129143500 +0300" stop="20261129145800 +0300" channel="vf-friends">
+    <title>т/с Эпизод с ретроспективным кадром</title>
+  </programme>
+  <programme start="20261129145800 +0300" stop="20261129152000 +0300" channel="vf-friends">
+    <title>т/с Эпизод с кроватью в виде гоночного автомобиля</title>
+  </programme>
+  <programme start="20261129152000 +0300" stop="20261129154300 +0300" channel="vf-friends">
+    <title>т/с Эпизод с гигантским тыкающим устройством</title>
+  </programme>
+  <programme start="20261129154300 +0300" stop="20261129160600 +0300" channel="vf-friends">
+    <title>т/с Эпизод с футболом</title>
+  </programme>
+  <programme start="20261129160600 +0300" stop="20261129162900 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где Рейчел увольняется</title>
+  </programme>
+  <programme start="20261129162900 +0300" stop="20261129165200 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где Чендлер не помнит, какая сестра</title>
+  </programme>
+  <programme start="20261129165200 +0300" stop="20261129171400 +0300" channel="vf-friends">
+    <title>т/с Эпизод с ревностью всех</title>
+  </programme>
+  <programme start="20261129171400 +0300" stop="20261129173700 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где Моника и Ричард просто друзья</title>
+  </programme>
+  <programme start="20261129173700 +0300" stop="20261129180000 +0300" channel="vf-friends">
+    <title>т/с Эпизод с экс-партнёром Фиби</title>
+  </programme>
+  <programme start="20261129180000 +0300" stop="20261129182300 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где Росс и Рейчел делают перерыв</title>
+  </programme>
+  <programme start="20261129182300 +0300" stop="20261129184600 +0300" channel="vf-friends">
+    <title>т/с Эпизод, когда наступает утро после</title>
+  </programme>
+  <programme start="20261129184600 +0300" stop="20261129190900 +0300" channel="vf-friends">
+    <title>т/с Эпизод с лыжной поездкой</title>
+  </programme>
+  <programme start="20261129190900 +0300" stop="20261129193100 +0300" channel="vf-friends">
+    <title>т/с Эпизод с кассетой гипноза</title>
+  </programme>
+  <programme start="20261129193100 +0300" stop="20261129195400 +0300" channel="vf-friends">
+    <title>т/с Эпизод с крошечной футболкой</title>
+  </programme>
+  <programme start="20261129195400 +0300" stop="20261129201700 +0300" channel="vf-friends">
+    <title>т/с Эпизод с кукольным домиком</title>
+  </programme>
+  <programme start="20261129201700 +0300" stop="20261129204000 +0300" channel="vf-friends">
+    <title>т/с Эпизод с цыплёнком и уткой</title>
+  </programme>
+  <programme start="20261129204000 +0300" stop="20261129210200 +0300" channel="vf-friends">
+    <title>т/с Эпизод с крикуном</title>
+  </programme>
+  <programme start="20261129210200 +0300" stop="20261129212500 +0300" channel="vf-friends">
+    <title>т/с Эпизод со штучкой Росса</title>
+  </programme>
+  <programme start="20261129212500 +0300" stop="20261129214800 +0300" channel="vf-friends">
+    <title>т/с Эпизод с чемпионом по боям без правил</title>
+  </programme>
+  <programme start="20261129214800 +0300" stop="20261129221100 +0300" channel="vf-friends">
+    <title>т/с Эпизод на пляже</title>
+  </programme>
+  <programme start="20261129221100 +0300" stop="20261129223400 +0300" channel="vf-friends">
+    <title>т/с Эпизод с медузой</title>
+  </programme>
+  <programme start="20261129223400 +0300" stop="20261129225600 +0300" channel="vf-friends">
+    <title>т/с Эпизод с кошкой</title>
+  </programme>
+  <programme start="20261129225600 +0300" stop="20261129231800 +0300" channel="vf-friends">
+    <title>т/с Эпизод с наручниками</title>
+  </programme>
+  <programme start="20261129231800 +0300" stop="20261129234000 +0300" channel="vf-friends">
+    <title>т/с Эпизод с танцем для бала</title>
+  </programme>
+  <programme start="20261129234000 +0300" stop="20261130000300 +0300" channel="vf-friends">
+    <title>т/с Эпизод с новой подругой Джо</title>
+  </programme>
+  <programme start="20261130000300 +0300" stop="20261130002500 +0300" channel="vf-friends">
+    <title>т/с Эпизод с девушкой-грязнулей</title>
+  </programme>
+  <programme start="20261130002500 +0300" stop="20261130004700 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где Чендлер пересекает черту</title>
+  </programme>
+  <programme start="20261130004700 +0300" stop="20261130011000 +0300" channel="vf-friends">
+    <title>т/с Эпизод с Чендлером в ящике</title>
+  </programme>
+  <programme start="20261130011000 +0300" stop="20261130013200 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где они идут на вечеринку!</title>
+  </programme>
+  <programme start="20261130013200 +0300" stop="20261130015500 +0300" channel="vf-friends">
+    <title>т/с Эпизод с девушкой из Пукипси</title>
+  </programme>
+  <programme start="20261130015500 +0300" stop="20261130021700 +0300" channel="vf-friends">
+    <title>т/с Эпизод с маткой Фиби</title>
+  </programme>
+  <programme start="20261130021700 +0300" stop="20261130023900 +0300" channel="vf-friends">
+    <title>т/с Эпизод с эмбрионами</title>
+  </programme>
+  <programme start="20261130023900 +0300" stop="20261130030100 +0300" channel="vf-friends">
+    <title>т/с Эпизод с влюблённостью Рэйчел</title>
+  </programme>
+  <programme start="20261130030100 +0300" stop="20261130032400 +0300" channel="vf-friends">
+    <title>т/с Эпизод с грязным днем Джо</title>
+  </programme>
+  <programme start="20261130032400 +0300" stop="20261130034600 +0300" channel="vf-friends">
+    <title>т/с Эпизод с регби</title>
+  </programme>
+  <programme start="20261130034600 +0300" stop="20261130040800 +0300" channel="vf-friends">
+    <title>т/с Эпизод с ложной вечеринкой</title>
+  </programme>
+  <programme start="20261130040800 +0300" stop="20261130043000 +0300" channel="vf-friends">
+    <title>т/с Эпизод с бесплатным порно</title>
+  </programme>
+  <programme start="20261130043000 +0300" stop="20261130045300 +0300" channel="vf-friends">
+    <title>т/с Эпизод с новым платьем Рэйчел</title>
+  </programme>
+  <programme start="20261130045300 +0300" stop="20261130051500 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где все спешат</title>
+  </programme>
+  <programme start="20261130051500 +0300" stop="20261130053700 +0300" channel="vf-friends">
+    <title>т/с Эпизод со свадебными платьями</title>
+  </programme>
+  <programme start="20261130053700 +0300" stop="20261130055900 +0300" channel="vf-friends">
+    <title>т/с Эпизод с приглашениями</title>
+  </programme>
+  <programme start="20261130055900 +0300" stop="20261130062200 +0300" channel="vf-friends">
+    <title>т/с Эпизод с самым плохим шафером всех времён</title>
+  </programme>
+  <programme start="20261130062200 +0300" stop="20261130064400 +0300" channel="vf-friends">
+    <title>т/с Эпизод со свадьбой Росса ┊ 1</title>
+  </programme>
+  <programme start="20261130064400 +0300" stop="20261130070600 +0300" channel="vf-friends">
+    <title>т/с Эпизод со свадьбой Росса ┊ 2</title>
+  </programme>
+  <programme start="20261130070600 +0300" stop="20261130072900 +0300" channel="vf-friends">
+    <title>т/с Эпизод после того, как Росс назвал имя Рэйчел</title>
+  </programme>
+  <programme start="20261130072900 +0300" stop="20261130075100 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где все целуются</title>
+  </programme>
+  <programme start="20261130075100 +0300" stop="20261130081300 +0300" channel="vf-friends">
+    <title>т/с Эпизод с тройней (Эпизод сотый)</title>
+  </programme>
+  <programme start="20261130081300 +0300" stop="20261130083500 +0300" channel="vf-friends">
+    <title>т/с Эпизод, где Фиби ненавидит канал PBS</title>
   </programme>
   <programme start="20261126002500 +0300" stop="20261126011900 +0300" channel="vf-series">
     <title>т/с Бесстыжие ┊ 80</title>
